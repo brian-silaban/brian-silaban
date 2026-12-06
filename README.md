@@ -25,7 +25,10 @@
 <!-- EVANGELION SDAT // INLINE LO-FI AUDIO PLAYER                            -->
 <!-- ======================================================================= -->
 
-https://github.com/user-attachments/assets/95a29ac9-1545-41d2-87dc-eaff4b64912c
+
+https://github.com/user-attachments/assets/f3bc43ec-aeff-4390-bc78-1c2e89cae226
+
+
 
 <br/>
 
