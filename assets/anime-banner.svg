@@ -216,13 +216,13 @@
       <!-- Minimal Monochrome Role Pills -->
       <g transform="translate(0, 124)">
         <rect x="0" y="0" width="84" height="26" rx="4" fill="#141722" stroke="#2e3345" stroke-width="1" />
-        <text x="42" y="17" text-anchor="middle" class="pill-text">CALM</text>
+        <text x="42" y="17" text-anchor="middle" class="pill-text">QUIET</text>
 
         <rect x="94" y="0" width="112" height="26" rx="4" fill="#141722" stroke="#2e3345" stroke-width="1" />
-        <text x="150" y="17" text-anchor="middle" class="pill-text">NIGHT</text>
+        <text x="150" y="17" text-anchor="middle" class="pill-text">MIDNIGHT</text>
 
         <rect x="216" y="0" width="90" height="26" rx="4" fill="#141722" stroke="#2e3345" stroke-width="1" />
-        <text x="261" y="17" text-anchor="middle" class="pill-text">CARAMEL</text>
+        <text x="261" y="17" text-anchor="middle" class="pill-text">COFFEE</text>
 
         <rect x="316" y="0" width="76" height="26" rx="4" fill="#141722" stroke="#f43f5e" stroke-opacity="0.65" stroke-width="1" />
         <text x="354" y="17" text-anchor="middle" class="pill-text">LINUX</text>
