@@ -211,7 +211,7 @@
 
       <!-- Crimson Vertical Bar + Subtitle -->
       <rect x="2" y="76" width="3" height="24" rx="1.5" fill="#f43f5e" />
-      <text x="16" y="93" class="hero-sub">Backend Architecture · Flutter Mobile · Linux Environment</text>
+      <text x="16" y="93" class="hero-sub">Hey there. Grab a coffee, hit play, and stay a while.</text>
 
       <!-- Minimal Monochrome Role Pills -->
       <g transform="translate(0, 124)">
