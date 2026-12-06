@@ -1,112 +1,117 @@
 <div align="center">
 
-  <!-- 🌌 MAKOTO SHINKAI TWILIGHT BANNER (CUSTOM ANIMATED SVG) -->
-  <img src="./assets/shinkai-banner.svg" alt="Brian Silaban - Makoto Shinkai Twilight Banner" width="100%" />
+  <!-- MONOCHROME ANIME HERO BANNER (CUSTOM ANIMATED SVG) -->
+  <img src="./assets/anime-banner.svg" alt="Brian Silaban - Monochrome Anime Banner" width="100%" />
 
   <br/>
 
-  <!-- ⌨️ ANIMATED TYPING SVG -->
+  <!-- MINIMAL MONOCHROME TYPING SVG -->
   <a href="https://github.com/brian-silaban">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=F9A8D4&center=true&vCenter=true&multiline=false&width=760&lines=%E2%9C%A8+Selamat+datang+di+ruang+koding+senja+Brian+Silaban...;%F0%9F%90%8D+Backend+Architecture+with+Python%2C+PostgreSQL+%26+MySQL;%F0%9F%93%B1+Crafting+Smooth+Cross-Platform+Apps+with+Flutter;%F0%9F%90%A7+Living+in+the+Linux+Terminal+%E2%80%A2+Powered+by+Lo-Fi+Beats+%E2%98%95" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3400&pause=1100&color=E4E4E7&center=true&vCenter=true&multiline=false&width=760&lines=%2F%2F+Selamat+datang+di+arsip+kode+Brian+Silaban...;Backend+Architecture+%C2%B7+Python%2C+PostgreSQL+%26+MySQL;Cross-Platform+Mobile+Apps+%C2%B7+Flutter+%26+Dart;Living+in+the+Linux+Terminal+%C2%B7+Evangelion+Lo-Fi" alt="Typing SVG" />
   </a>
 
   <br/>
 
-  <!-- 🌸 AESTHETIC MOOD TAGS -->
-  <img src="https://img.shields.io/badge/黄昏時-Tasogare--doki-c084fc?style=for-the-badge&labelColor=1e1b4b" alt="Tasogare-doki" />
-  <img src="https://img.shields.io/badge/Vibe-Lo--Fi_%26_Chill_☕-f472b6?style=for-the-badge&labelColor=1e1b4b" alt="Lo-Fi & Chill" />
-  <img src="https://img.shields.io/badge/OS-Linux_🐧-38bdf8?style=for-the-badge&labelColor=1e1b4b" alt="Linux" />
+  <!-- MINIMAL MONOCHROME TAGS -->
+  <img src="https://img.shields.io/badge/STYLE-MONOCHROME_ANIME-141722?style=for-the-badge&labelColor=090a0f" alt="Monochrome Anime" />
+  <img src="https://img.shields.io/badge/OS-GNU%2FLINUX-141722?style=for-the-badge&labelColor=090a0f" alt="GNU/Linux" />
+  <img src="https://img.shields.io/badge/STATUS-ONLINE-e11d48?style=for-the-badge&labelColor=090a0f" alt="Status Online" />
 
 </div>
 
 <br/>
 
-<div align="center">
-  <img src="./assets/twilight-divider.svg" alt="divider" width="100%" />
-</div>
-
 <!-- ======================================================================= -->
-<!-- 🪪 ANIME RPG STATUS WINDOW // CHARACTER CARD                            -->
+<!-- EVANGELION SDAT // CLICKABLE LO-FI AUDIO PLAYER                         -->
 <!-- ======================================================================= -->
 
 <div align="center">
-  <h3>✨ 『 STATUS WINDOW // キャラクター情報 』 ✨</h3>
-  <p><i>"Di antara langit senja dan baris-baris kode yang tenang, setiap sistem dirangkai dengan presisi."</i></p>
-
-  <!-- 🎮 CUSTOM ANIMATED RPG STATUS WINDOW & COZY LO-FI ROOM -->
-  <img src="./assets/status-window.svg" alt="Brian Silaban RPG Status Window" width="100%" />
+  <a href="https://github.com/brian-silaban/brian-silaban/raw/main/assets/a%20cruel%20angel%27s%20thesis%20%28evangelion%20lofi%29.mp3" title="Play A Cruel Angel's Thesis (Evangelion Lo-Fi)">
+    <img src="./assets/music-player.svg" alt="Play A Cruel Angel's Thesis (Evangelion Lo-Fi)" width="100%" />
+  </a>
 </div>
 
 <br/>
 
-<!-- 🖥️ TERMINAL & RPG BIO TABLE -->
+<div align="center">
+  <img src="./assets/mono-divider.svg" alt="divider" width="100%" />
+</div>
+
+<!-- ======================================================================= -->
+<!-- ANIME DOSSIER // CHARACTER STATUS WINDOW                                -->
+<!-- ======================================================================= -->
+
+<div align="center">
+  <h3>『 DOSSIER // キャラクター情報 』</h3>
+  <p><i>"Di antara kesunyian malam dan baris kode yang presisi, setiap sistem dirancang untuk bertahan."</i></p>
+
+  <img src="./assets/status-window.svg" alt="Brian Silaban Anime Dossier" width="100%" />
+</div>
+
+<br/>
+
+<!-- TERMINAL SPEC & MONOCHROME TECH ARSENAL -->
 <table align="center" width="100%">
   <tr>
     <td width="52%" valign="top">
-      <h4>📜 <code>brian@linux:~$ cat character_sheet.yaml</code></h4>
+      <h4><code>brian@linux:~$ cat profile.yaml</code></h4>
 
 ```yaml
-player:
+operator:
   name: "Brian Silaban"
   handle: "@brian-silaban"
-  class: "Backend & Mobile Developer"
-  alignment: "Chaotic Cozy / Clean Coder"
+  role: "Backend & Mobile Developer"
+  style: "Minimalist / Clean Architecture"
 
 environment:
-  os: "Linux Mint Cinnamon 🐧"
-  time_of_day: "Tasogare-doki (Twilight / Senja)"
-  soundtrack: "Chill Lo-Fi Beats & Rain Sounds 🎧"
+  os: "Linux Mint Cinnamon"
+  shell: "Bash / Linux CLI"
+  soundtrack: "A Cruel Angel's Thesis (Lo-Fi)"
 
-current_quests:
+active_focus:
   - "Merancang backend & skema database yang scalable"
   - "Membangun aplikasi mobile lintas platform dengan Flutter"
-  - "Mengulik otomasi dan workflow di ekosistem Linux"
+  - "Mengoptimalkan workflow harian di ekosistem Linux"
 ```
 
   </td>
     <td width="48%" valign="top">
-      <h4>🎒 <code>Equipped Arsenal &amp; Magic</code></h4>
-      <p><b>🐍 Backend &amp; Database</b></p>
+      <h4><code>// Equipped Tech Stack</code></h4>
+      <p><b>Backend &amp; Database</b></p>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+        <img src="https://img.shields.io/badge/Python-141722?style=for-the-badge&logo=python&logoColor=e4e4e7" alt="Python" />
+        <img src="https://img.shields.io/badge/PostgreSQL-141722?style=for-the-badge&logo=postgresql&logoColor=e4e4e7" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/MySQL-141722?style=for-the-badge&logo=mysql&logoColor=e4e4e7" alt="MySQL" />
       </p>
-      <p><b>📱 Mobile Development</b></p>
+      <p><b>Mobile Development</b></p>
       <p>
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
+        <img src="https://img.shields.io/badge/Flutter-141722?style=for-the-badge&logo=flutter&logoColor=e4e4e7" alt="Flutter" />
+        <img src="https://img.shields.io/badge/Dart-141722?style=for-the-badge&logo=dart&logoColor=e4e4e7" alt="Dart" />
       </p>
-      <p><b>🐧 System, OS &amp; Dev Tools</b></p>
+      <p><b>System &amp; Tools</b></p>
       <p>
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-        <img src="https://img.shields.io/badge/Bash_/_Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-      </p>
-      <hr/>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=py,postgres,mysql,flutter,dart,linux,bash,git,github,vscode&theme=dark" alt="Skill Icons" />
+        <img src="https://img.shields.io/badge/Linux-141722?style=for-the-badge&logo=linux&logoColor=e4e4e7" alt="Linux" />
+        <img src="https://img.shields.io/badge/Bash-141722?style=for-the-badge&logo=gnubash&logoColor=e4e4e7" alt="Bash" />
+        <img src="https://img.shields.io/badge/Git-141722?style=for-the-badge&logo=git&logoColor=e4e4e7" alt="Git" />
+        <img src="https://img.shields.io/badge/VS_Code-141722?style=for-the-badge&logo=visualstudiocode&logoColor=e4e4e7" alt="VS Code" />
       </p>
     </td>
   </tr>
 </table>
 
 <div align="center">
-  <img src="./assets/twilight-divider.svg" alt="divider" width="100%" />
+  <img src="./assets/mono-divider.svg" alt="divider" width="100%" />
 </div>
 
 <!-- ======================================================================= -->
-<!-- 🌠 TWILIGHT QUOTE & COZY FOOTER                                         -->
+<!-- MINIMAL ANIME FOOTER                                                    -->
 <!-- ======================================================================= -->
 
 <div align="center">
   <br/>
   <blockquote>
-    <p><i>"Momen ketika hari berganti malam dan dunia tampak kabur, itulah <b>Katawaredoki</b>.<br/>Tempat di mana imajinasi, secangkir kopi, dan baris kode bertemu."</i></p>
-    <sub>— Terinspirasi dari <b>Kimi no Na wa (Makoto Shinkai)</b> • Ruang Koding Senja <b>@brian-silaban</b></sub>
+    <p><i>"Simplicity is the quietest form of precision."</i></p>
+    <sub>— <b>@brian-silaban</b> · Monochrome Anime Workspace · EOF // 終</sub>
   </blockquote>
   <br/>
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,35:6d28d9,70:db2777,100:f59e0b&height=110&section=footer" width="100%" alt="Footer Wave" />
 </div>
-
