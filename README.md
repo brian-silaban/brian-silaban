@@ -22,14 +22,10 @@
 <br/>
 
 <!-- ======================================================================= -->
-<!-- EVANGELION SDAT // CLICKABLE LO-FI AUDIO PLAYER                         -->
+<!-- EVANGELION SDAT // INLINE LO-FI AUDIO PLAYER                            -->
 <!-- ======================================================================= -->
 
-<div align="center">
-  <a href="https://github.com/brian-silaban/brian-silaban/raw/main/assets/a%20cruel%20angel%27s%20thesis%20%28evangelion%20lofi%29.mp3" title="Play A Cruel Angel's Thesis (Evangelion Lo-Fi)">
-    <img src="./assets/music-player.svg" alt="Play A Cruel Angel's Thesis (Evangelion Lo-Fi)" width="100%" />
-  </a>
-</div>
+https://github.com/user-attachments/assets/80000cb1-e1a8-4242-8dd7-1b36fd5b6830
 
 <br/>
 
