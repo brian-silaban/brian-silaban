@@ -7,7 +7,7 @@
 
   <!-- MINIMAL MONOCHROME TYPING SVG -->
   <a href="https://github.com/brian-silaban">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3400&pause=1100&color=E4E4E7&center=true&vCenter=true&multiline=false&width=760&lines=%2F%2F+Selamat+datang+di+arsip+kode+Brian+Silaban...;Backend+Architecture+%C2%B7+Python%2C+PostgreSQL+%26+MySQL;Cross-Platform+Mobile+Apps+%C2%B7+Flutter+%26+Dart;Living+in+the+Linux+Terminal+%C2%B7+Evangelion+Lo-Fi" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3400&pause=1100&color=E4E4E7&center=true&vCenter=true&multiline=false&width=760&lines=%2F%2F+Selamat+datang+di+pustaka+Brian+Silaban...;Quiet+Midnight+%C2%B7+Rainy+Window+%26+Warm+Coffee;Slow+Nights+%C2%B7+Monochrome+Anime+%26+Lo-Fi+Beats;Living+in+GNU%2FLinux+%C2%B7+Evangelion+Lo-Fi" alt="Typing SVG" />
   </a>
 
   <br/>
@@ -26,7 +26,11 @@
 <!-- ======================================================================= -->
 
 
-https://github.com/user-attachments/assets/f3bc43ec-aeff-4390-bc78-1c2e89cae226
+
+
+https://github.com/user-attachments/assets/0c151764-c66b-4fab-a580-a121e848e815
+
+
 
 
 
