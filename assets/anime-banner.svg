@@ -198,7 +198,7 @@
 
     <!-- Top Telemetry Bar -->
     <g transform="translate(46, 36)">
-      <text x="14" y="0" class="hud-mono">NEO-TOKYO LO-FI ARCHIVE</text>
+      <text x="0" y="0" class="hud-mono">NEO-TOKYO LO-FI ARCHIVE</text>
     </g>
     <text x="1054" y="36" text-anchor="end" class="hud-mono">SYS.STATUS :: ONLINE</text>
 
